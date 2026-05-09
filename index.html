@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Laptop Scroll Reveal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top">&lt;/&gt;Bash</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="scroll-track" id="scrollTrack">
+      <main class="scene" id="scene" aria-label="Interactive workstation scene">
+        <div class="depth-layer"></div>
+
+        <section class="hero-stage" id="heroStage">
+          <div class="hero-image" id="heroImage"></div>
+          <div class="vignette"></div>
+          <div class="screen-focus" id="screenFocus"></div>
+        </section>
+
+        <section class="wallpaper-view" id="wallpaperView" aria-label="Laptop wallpaper fullscreen">
+          <div class="bash-logo" aria-label="</>Bash logo">
+            <span class="bash-icon">&lt;/&gt;</span>
+            <span class="bash-word">&lt;/&gt;Bash</span>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <main class="content" id="top">
+      <section class="section intro" aria-label="Intro">
+        <h1>Future-Ready Tech Solutions</h1>
+        <p>
+          We are a technology-focused company building impactful digital and hardware-driven solutions.
+          Our team delivers modern products across web, mobile, AI, robotics, and advanced 3D workflows.
+        </p>
+        <a class="cta" href="#contact">Start Your Project</a>
+      </section>
+
+      <section class="section" id="about" aria-label="About us">
+        <h2>About</h2>
+        <p>
+          &lt;/&gt;Bash is a multidisciplinary tech company focused on transforming ideas into real-world
+          products. We combine product design, software engineering, AI capabilities, and physical
+          prototyping to help businesses launch faster and scale smarter.
+        </p>
+      </section>
+
+      <section class="section services-section" id="services" aria-label="Services">
+        <h2>Services</h2>
+        <div class="cards">
+          <article class="card" data-animate>
+            <span class="card-icon">01</span>
+            <h3>Web Designing</h3>
+            <p>High-impact websites with modern UI, responsive layouts, and conversion-focused structure.</p>
+          </article>
+          <article class="card" data-animate>
+            <span class="card-icon">02</span>
+            <h3>App Development</h3>
+            <p>Custom web and mobile applications engineered for speed, stability, and scale.</p>
+          </article>
+          <article class="card" data-animate>
+            <span class="card-icon">03</span>
+            <h3>AI &amp; ML Solutions</h3>
+            <p>Intelligent systems, automation pipelines, and machine learning integration for business use.</p>
+          </article>
+          <article class="card" data-animate>
+            <span class="card-icon">04</span>
+            <h3>Robotics Development</h3>
+            <p>Embedded control, automation logic, and robotics prototyping for practical applications.</p>
+          </article>
+          <article class="card" data-animate>
+            <span class="card-icon">05</span>
+            <h3>3D Designing</h3>
+            <p>Precision 3D models, product visualization, and design assets for engineering and branding.</p>
+          </article>
+          <article class="card" data-animate>
+            <span class="card-icon">06</span>
+            <h3>3D Printing</h3>
+            <p>Rapid prototyping and production-ready 3D printed components from digital concepts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects" aria-label="Projects">
+        <h2>Projects</h2>
+        <p>
+          A quick look at selected work across software, AI systems, robotics prototypes, and fabrication.
+        </p>
+        <div class="project-grid">
+          <article class="project-card" data-animate>
+            <span class="project-tag">Web Platform</span>
+            <h3>Smart Portfolio Suite</h3>
+            <p>High-performance multi-page business website with CMS-ready content architecture.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <span class="project-tag">AI &amp; ML</span>
+            <h3>Vision-Based Defect Detection</h3>
+            <p>Computer vision pipeline for real-time quality inspection on production lines.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <span class="project-tag">Robotics</span>
+            <h3>Autonomous Service Bot</h3>
+            <p>Prototype robot with sensor fusion, route logic, and task-specific automation controls.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <span class="project-tag">3D Design</span>
+            <h3>Industrial Enclosure CAD</h3>
+            <p>Precision mechanical design and render-ready product visualization for manufacturing.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <span class="project-tag">3D Printing</span>
+            <h3>Rapid Prototype Program</h3>
+            <p>Functional 3D-printed parts with iterative testing to shorten hardware development cycles.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <span class="project-tag">Mobile App</span>
+            <h3>Field Ops Companion</h3>
+            <p>Cross-platform app for monitoring projects, reports, and workflows from remote sites.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-label="Contact">
+        <h2>Contact</h2>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell us what you need"></textarea>
+          </label>
+          <button type="button">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 &lt;/&gt;Bash. All rights reserved.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
